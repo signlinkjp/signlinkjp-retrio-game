@@ -1,0 +1,22 @@
+{
+  "appId": "jp.signlink.Retrio",
+  "appName": "RETRIO",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "hostname": "localhost",
+    "iosScheme": "capacitor",
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#100e11",
+    "scrollEnabled": false,
+    "zoomEnabled": false,
+    "allowsLinkPreview": false
+  },
+  "android": {
+    "backgroundColor": "#100e11",
+    "allowMixedContent": false
+  }
+}

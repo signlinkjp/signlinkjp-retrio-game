@@ -1,0 +1,22 @@
+node_modules/
+.DS_Store
+*.log
+
+# Capacitor / Xcode generated
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/App/App/config.xml
+ios/App/Pods/
+ios/App/build/
+ios/App/output/
+ios/DerivedData/
+ios/xcuserdata/
+ios/App/App.xcworkspace/xcuserdata/
+ios/App/App.xcodeproj/xcuserdata/
+ios/App/App.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Signing material never goes into git
+*.p12
+*.mobileprovision
+*.p8
+*.cer

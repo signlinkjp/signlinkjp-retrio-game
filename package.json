@@ -1,0 +1,29 @@
+{
+  "name": "retrio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RETRIO — 3画面レトロ端末＆ピクセルカメラ（Capacitor 8 / iOS / v1.0.0）",
+  "scripts": {
+    "test": "node tests/logic.cjs && node tests/pixel.cjs && node tests/ios_config.cjs",
+    "test:logic": "node tests/logic.cjs",
+    "test:pixel": "node tests/pixel.cjs",
+    "test:ios": "node tests/ios_config.cjs",
+    "test:browser": "python3 tests/smoke.py && python3 tests/camera_smoke.py && python3 tests/native_bridge_smoke.py",
+    "standalone": "python3 tools/make_standalone.py",
+    "icons": "python3 tools/make_icons.py",
+    "ios:sync": "node -r ./tools/cap-shim.cjs node_modules/@capacitor/cli/bin/capacitor sync ios",
+    "ios:add": "node -r ./tools/cap-shim.cjs node_modules/@capacitor/cli/bin/capacitor add ios",
+    "ios:open": "node -r ./tools/cap-shim.cjs node_modules/@capacitor/cli/bin/capacitor open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.6.2",
+    "@capacitor/ios": "8.6.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.2",
+    "@napi-rs/canvas": "1.2.1"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
